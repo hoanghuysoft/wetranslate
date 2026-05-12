@@ -2,7 +2,7 @@
   "expo": {
     "name": "WeTranslate",
     "slug": "WeTranslate",
-    "version": "1.0.0",
+    "version": "26.5.1",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "wetranslate",
@@ -18,7 +18,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.tuanwork04.WeTranslate"
+      "package": "com.techfox.wetranslate"
     },
     "web": {
       "output": "static",
@@ -29,20 +29,33 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#fff",
           "android": {
             "image": "./assets/images/splash-icon.png",
-            "imageWidth": 76
+            "imageWidth": 180
           }
         }
       ],
       "expo-font",
       "expo-image",
-      "expo-web-browser"
+      "expo-web-browser",
+      "./modules/process-text/app.plugin.js"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "89c8f0a1-69b3-4198-bbb9-2dd96cdb1522"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/89c8f0a1-69b3-4198-bbb9-2dd96cdb1522"
     }
   }
 }
